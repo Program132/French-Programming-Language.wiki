@@ -12,10 +12,10 @@ Ici, si on ne met rien comme argument on obtiendra rien. Si vous souhaitez envoy
 
 Par exemple, une conversation pourrait être : 
 
-`envoyer Salut, comment vas-tu ?
+```envoyer Salut, comment vas-tu ?
 
 envoyer Tres bien et toi?
 envoyer Ca va, ca va.
-`
+```
 
 Vous remarquerez qu'aucune des phrases ci-dessus a des caractères spéciaux. Pourquoi : les ordinateurs. Si vous mettez des caractères spéciaux comme: é, #, @ ou encore à vous obtiendrez des caractères complètement étrange.
