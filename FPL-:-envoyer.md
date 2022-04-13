@@ -19,4 +19,13 @@ envoyer Tres bien et toi?
 envoyer Ca va, ca va.
 ```
 
-Vous remarquerez qu'aucune des phrases ci-dessus a des caractères spéciaux. Pourquoi : les ordinateurs. Si vous mettez des caractères spéciaux comme: é, #, @ ou encore à vous obtiendrez des caractères complètement étrange.
+Dans la console on obtiendra :
+
+```
+Salut, comment vas-tu ?
+Tres bien et toi?
+Ca va, ca va.
+```
+
+
+Vous remarquerez qu'aucune des phrases ci-dessus a des caractères spéciaux. Pourquoi : les ordinateurs. Si vous mettez des caractères spéciaux comme: é, #, @ ou encore à vous obtiendrez des caractères complètement étrange. De plus, constatez que l'espace vide dans l'exemple n'est pas dans le résultat dans la console.
