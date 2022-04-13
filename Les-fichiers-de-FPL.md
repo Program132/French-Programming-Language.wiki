@@ -17,3 +17,5 @@ Il va vous permettre de coder, ce fichier va recevoir votre code. Attention à n
 ## Le fichier générer par votre système d'exploitation
 
 Celui-ci va "traduire" votre code, c'est lui qui va transformer votre en code en résultat.
+
+Vous trouverez dans les versions récentes deux types de fichier, _.exe_ et _.out_ ceux qui sont sur _Windows_ doivent utiliser le _.exe_ et ceux sur _Linux_ le fichier _.out_ !
