@@ -1,4 +1,4 @@
-# Bienvenue au wiki de **FPL **!
+# Bienvenue au wiki de **FPL** !
 
 Dans ce wiki vous apprendrez les bases du langage **FPL**.
 
