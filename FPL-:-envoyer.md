@@ -4,7 +4,7 @@ En FPL, on utilise que des mots français ! Par conséquent, nous devrons utilis
 
 Pour envoyer un message dans la console, on utilisera _**envoyer**_ ! Pourquoi : print veut dire imprimer, mais pour rendre cela plus compréhensible, le langage utilisera _envoyer_, et on n'imprime pas quelque chose avec notre imprimante.
 
-## Le format à suivre
+## La base
 
 En FPL, chaque instruction à un format à suivre. Pour _envoyer_ : `envoyer [MESSAGE]`
 
