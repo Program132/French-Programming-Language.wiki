@@ -4,9 +4,10 @@ FPL est un langage de programmation créer par Program. Actuellement, l'objectif
 
 Ce langage de programmation est et le sera totalement français! 
 
-L'objectif est que ce soit un langage qui parle aux étudiants qui souhaitent devenir développeur et découvrir le code.
+Le Python est un langage que l'on apprend forcément au lycée. Cependant, il est rapide certes mais non facile à comprendre, et selon moi il n'est pas très logique...
+Donc, FPL a pour objectif que ce soit un langage qui parle aux étudiants qui souhaitent devenir développeur et/ou découvrir le code.
 
-FPL est créer avec le langage C++ pour plusieurs chose :
+Par ailleurs, FPL est créer avec le langage C++ pour plusieurs chose :
 
 - Facilité
 - Popularité
